@@ -1,6 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# LTspice generated data
 *.raw
 *.log
 *.net
 *.op.raw
-*.tran.raw
-.DS_Store
+*.fft
+*.ac0
+*.dc0
+*.tran

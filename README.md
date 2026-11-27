@@ -1,52 +1,95 @@
-# Electronics Projects
+# Electronics II — Analog Circuit Design Project
 
+![Electronics II — Analog Circuit Design](assets/banner.png)
 
-<p align="center">
-  <img src="assets/banner.png" alt="Electronics I and II — Analog Circuit Design and Simulation" width="100%">
-</p>
+A two-phase analog circuit design project completed for the **Electronics II** course. The repository brings together the two corrected phase reports and their LTspice schematic source files.
 
-This repository groups the two electronics project archives supplied for cleanup. They are kept in separate course/phase folders because the original report covers identify them as **Electronics I — Project Phase 1** and **Electronics II — Project Phase 2**.
+> **Course:** Electronics II  
+> **Project organization:** Phase 1 and Phase 2 are parts of the same course project.
 
-## Projects
+## Project overview
 
-### 1. Electronics I — Project Phase 1
-MOSFET differential-amplifier design, including differential/active-load stages, current mirrors, operating-point analysis, gain, resistance, output swing, and power.
+### Phase 1 — MOSFET Differential Amplifier Design
 
-[Open the Phase 1 README](phase-1-electronics-i/README.md)
+Phase 1 studies MOSFET differential-amplifier topologies and their design trade-offs, progressing through resistive-load, active-load, and current-mirror-based configurations.
 
-![Electronics I differential amplifier results](phase-1-electronics-i/assets/screenshots/differential-amplifier-gain.png)
+The report includes:
+- DC operating-point calculations and LTspice verification
+- Differential-mode and common-mode gain analysis
+- Input and output resistance analysis
+- Output swing and power-consumption calculations
+- Comparison of hand calculations with simulation results
 
-### 2. Electronics II — Project Phase 2
-Feedback-based power-amplifier design with a differential input stage, push-pull BJT output stage, folded-cascode/high-gain design, and THD analysis.
+![Phase 1 differential-pair design](assets/phase-1-differential-pair.png)
 
-[Open the Phase 2 README](phase-2-electronics-ii/README.md)
+![Phase 1 active-load stage](assets/phase-1-active-load.png)
 
-![Electronics II power amplifier THD analysis](phase-2-electronics-ii/assets/screenshots/thd-analysis.png)
+### Phase 2 — Power Amplifier and Folded-Cascode Design
 
-## Repository layout
+Phase 2 contains the power-amplifier work and a folded-cascode design study documented in the submitted report.
+
+Topics covered include:
+- Differential input stage and BJT push-pull output stage
+- Biasing and feedback intended to reduce the crossover dead zone
+- LTspice transient and frequency-domain analysis
+- Folded-cascode topology and current-mirror biasing
+- Gain, output swing, power consumption, and THD evaluation
+
+![Phase 2 power-amplifier LTspice schematic](assets/phase-2-power-amplifier.png)
+
+![Phase 2 folded-cascode design](assets/phase-2-folded-cascode.png)
+
+![Phase 2 reported performance](assets/phase-2-results.png)
+
+## Repository structure
 
 ```text
-.
-├── phase-1-electronics-i/
+electronics-ii-analog-circuit-design/
+├── README.md
+├── .gitignore
+├── assets/
+│   ├── banner.png
+│   └── phase previews
+├── phase-1/
+│   ├── README.md
+│   ├── report/
+│   │   └── phase-1-report.pdf
 │   ├── ltspice/
-│   ├── docs/
-│   ├── assets/screenshots/
-│   └── README.md
-└── phase-2-electronics-ii/
+│   │   ├── part1.asc
+│   │   ├── part2.asc
+│   │   ├── part3.asc
+│   │   ├── part4.asc
+│   │   └── ROUTC.asc
+│   └── assets/
+└── phase-2/
+    ├── README.md
+    ├── report/
+    │   └── phase-2-report.pdf
     ├── ltspice/
-    ├── docs/
-    ├── assets/screenshots/
-    └── README.md
+    │   ├── main-circuit.asc
+    │   ├── designed-circuit.asc
+    │   └── folded-cascode.asc
+    └── assets/
 ```
 
-## Requirements
+## Tools and file formats
 
-- LTspice for opening and simulating the `.asc` schematics.
-- A PDF reader for the submitted reports.
+- **LTspice** — schematic capture and circuit simulation
+- **PDF** — submitted phase reports (Persian)
+- **PNG** — selected figures extracted from the submitted reports
+- **ASC** — LTspice schematic source files
+
+## How to explore
+
+1. Open the relevant phase folder.
+2. Read its `README.md` for a short phase-specific guide.
+3. Open the PDF report in `report/`.
+4. Open the `.asc` schematic files in LTspice to inspect the circuit designs.
+
+Some schematics may rely on model definitions or simulation settings described in the reports. Check those details before running a schematic in a different LTspice environment.
 
 ## Notes
 
-- The original report PDFs are preserved.
-- LTspice schematic filenames were normalized for readability; the circuit contents were copied from the supplied archives.
-- Screenshots in `assets/screenshots/` are cropped from the supplied project reports.
-- No new simulation results were generated during packaging.
+- Both submitted reports identify the course as **Electronics II**.
+- The original reports are in Persian. The public copies in this repository have the student ID removed from the cover pages; the technical report content is otherwise retained.
+- Figures in this repository are previews extracted from the submitted reports. Reported values and plots are presented as documented in those reports; they have not been independently re-simulated as part of preparing this repository.
